@@ -2,6 +2,10 @@
 
 VetCommandCenter is a Phoenix LiveView + PostgreSQL veterinary clinic command center.
 
+## Why I built this
+
+A veterinary clinic runs on records that must be trustworthy: who did what, when, to which patient — and that record has to survive audits and disputes. I wanted a command center where that trust is structural: generated auth, append-only audit events with actor snapshots, and time-sortable ULIDs from day one, on Phoenix LiveView so the whole clinic sees state in real time.
+
 ## Current implementation status
 
 This repository currently contains:
